@@ -1,0 +1,83 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+
+.default-input {
+    @apply block w-full px-4 py-2 text-base text-gray-700 transition duration-150 ease-in-out bg-white border border-gray-300 rounded-md appearance-none focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500;
+}
+
+.default-input-password {
+    @apply block w-full pl-4 pr-10 py-2 text-base text-gray-700 transition duration-150 ease-in-out bg-white border border-gray-300 rounded-md appearance-none focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500;
+}
+
+.default-label {
+    @apply block text-sm font-medium leading-6 text-gray-900 mb-1;
+}
+
+.default-button,
+.primary-button,
+.success-button,
+.danger-button,
+.warning-button,
+.info-button {
+    @apply block w-full px-3 py-2 inline-flex gap-2 justify-center items-center text-center font-semibold text-white rounded-md focus:outline-none focus:ring-2 focus:ring-offset-2 transition duration-150 ease-in-out;
+}
+
+.default-button {
+    @apply bg-blue-500 hover:bg-blue-600 focus:ring-blue-500;
+}
+
+.primary-button {
+    @apply bg-blue-500 hover:bg-blue-600 focus:ring-blue-500;
+}
+
+.success-button {
+    @apply bg-green-500 hover:bg-green-600 focus:ring-green-500;
+}
+
+.danger-button {
+    @apply bg-red-500 hover:bg-red-600 focus:ring-red-500;
+}
+
+.warning-button {
+    @apply bg-yellow-500 hover:bg-yellow-600 focus:ring-yellow-500;
+}
+
+.info-button {
+    @apply bg-indigo-500 hover:bg-indigo-600 focus:ring-indigo-500;
+}
+
+input[type="checkbox"] {
+    appearance: none;
+    background-color: inherit;
+    margin: 0;
+    font: inherit;
+    color: currentColor;
+    width: 1.15em;
+    height: 1.15em;
+    @apply mr-2 border-2 border-blue-300 rounded-md flex items-center justify-center cursor-pointer;
+}
+
+input[type="checkbox"]:checked::before {
+    content: "";
+    display: block;
+    width: 80%;
+    height: 80%;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'%3E%3C/polyline%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+input[type="checkbox"]:checked {
+    background-color: #3b82f6;
+    border: #3b82f6;
+}
